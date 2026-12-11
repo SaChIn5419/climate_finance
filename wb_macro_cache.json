@@ -1,0 +1,71 @@
+{
+  "fetched_at_utc": "2026-12-11T05:43:43Z",
+  "source": "World Bank Open Data API v2 (https://api.worldbank.org/v2/country/IND/indicator/...)",
+  "country": "IND",
+  "indicators": {
+    "FR.INR.LEND": {
+      "name": "Lending interest rate (%)",
+      "latest_value": 8.56714285714286,
+      "latest_year": "2022",
+      "series": [
+        {"year": "2022", "value": 8.56714285714286},
+        {"year": "2021", "value": 8.69833333333333},
+        {"year": "2020", "value": 9.15},
+        {"year": "2019", "value": 9.46625},
+        {"year": "2018", "value": 9.45416666666667}
+      ]
+    },
+    "PA.NUS.FCRF": {
+      "name": "Official exchange rate (LCU per US$, period average)",
+      "latest_value": 87.1584483507393,
+      "latest_year": "2025",
+      "series": [
+        {"year": "2025", "value": 87.1584483507393},
+        {"year": "2024", "value": 83.669281580941},
+        {"year": "2023", "value": 82.5992764460784},
+        {"year": "2022", "value": 78.6044905829915},
+        {"year": "2021", "value": 73.9180128154351}
+      ]
+    },
+    "FP.CPI.TOTL.ZG": {
+      "name": "Inflation, consumer prices (annual %)",
+      "latest_value": 2.39884954182294,
+      "latest_year": "2025",
+      "five_year_avg_2021_2025": 4.966293970640198,
+      "series": [
+        {"year": "2025", "value": 2.39884954182294},
+        {"year": "2024", "value": 4.9530355097366},
+        {"year": "2023", "value": 5.64914318907925},
+        {"year": "2022", "value": 6.69903414079857},
+        {"year": "2021", "value": 5.13140747176363}
+      ]
+    }
+  },
+  "supplemental_public_benchmarks": {
+    "sbi_1yr_mclr_pct": 8.85,
+    "sbi_1yr_mclr_source": "SBI 1-Year MCLR (8.85%, Dec 2026) / RBI Repo Rate (6.00%, Dec 2026)",
+    "cea_v20_grid_ef_tco2_per_mwh": 0.727,
+    "cea_v20_solar_cm_tco2_per_mwh": 0.861,
+    "cea_v20_source": "CEA CO2 Baseline Database Version 20.0 (Dec 2024, FY 2023-24)",
+    "ipcc_diesel_ef_kg_co2_per_liter": 2.68,
+    "ipcc_source": "IPCC 2006 Guidelines Vol. 2 (74,100 kg CO2/TJ x 43.0 TJ/Gg x 0.84 kg/L)",
+    "wb_spc_low_2020_usd": 40.0,
+    "wb_spc_low_2030_usd": 50.0,
+    "wb_spc_high_2020_usd": 80.0,
+    "wb_spc_high_2030_usd": 100.0,
+    "wb_spc_escalation_pct": 2.25,
+    "wb_spc_source": "World Bank Guidance Note on Shadow Price of Carbon in Economic Analysis (2017)",
+    "icar_ciphet_2015_fruits_loss_pct": "6.70% - 15.88%",
+    "icar_ciphet_2015_veg_loss_pct": "4.58% - 12.44%",
+    "nabcons_2022_fruits_loss_pct": "6.02% - 15.05%",
+    "nabcons_2022_veg_loss_pct": "4.87% - 11.61%",
+    "adb_sdr_env_pct": 6.0,
+    "adb_sdr_standard_pct": 9.0,
+    "adb_scf_india": 0.90,
+    "adb_source": "ADB Guidelines for the Economic Analysis of Projects (2017)",
+    "gcf_loan_tier2_tenor_yrs": "8-15",
+    "gcf_loan_tier2_grace_yrs": "2-4",
+    "gcf_service_fee_pct": 0.75,
+    "gcf_source": "GCF Board Decision B.09/04 & Annex 11 EFA Guidelines"
+  }
+}
