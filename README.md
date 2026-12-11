@@ -39,8 +39,7 @@ Two-way sensitivity testing confirms that **utilization/revenue shortfall** is t
 - **IPCC (2006) & CEA India v20.0 (2024)**: `2.68 kg CO₂/L` diesel EF and `0.727 tCO₂/MWh` grid EF reference
 - **World Bank Guidance Note**: Shadow Price of Carbon (`$60/tCO₂e` Yr 1, escalating `2.0%/yr`)
 
-### Reproducibility
-```bash
-python3 build_4tab_efa.py
-```
-This regenerates `GCF_Solar_Cold_Storage_EFA.xlsx` from `data_fetcher.py` and `wb_macro_cache.json` (or live World Bank API when `prefer_live=True`).
+### Repository Contents
+- `GCF_Solar_Cold_Storage_EFA.xlsx` — 4-tab GCF Annex 11 EFA workbook (`Inputs_Assumptions`, `Financial_Model`, `Economic_Model`, `Sensitivity_Dashboard`)
+- `wb_macro_cache.json` — World Bank Open Data API (`IND`) snapshot and cited public benchmark metadata
+- `README.md` — 1-page executive memo and methodology summary
