@@ -6,7 +6,7 @@
 
 ---
 
-## Executive Memo (1-Page GCF Investment Justification)
+## Executive Memo (GCF Investment Justification)
 
 ### 1. Investment Thesis & Financial Additionality
 Rural decentralized solar cold storage in India faces a classic climate-finance viability gap: high upfront capital expenditure ($5.00M across 50 hubs) combined with a $400,000 Year-8 battery/thermal storage overhaul yields an **Unblended Project FIRR of 5.07%** and an **Unblended FNPV of -$1,307,502** at a 10.0% commercial hurdle rate (WACC). Even with steady-state rental revenues of $760,000/yr ($15,200/unit/yr at 75% utilization) and $250,000/yr in O&M, standalone cash flows cannot recover commercial debt and equity costs within a 15-year horizon. Consequently, commercial banks and private agri-infra investors will not finance the network on market terms without concessional climate intervention.
